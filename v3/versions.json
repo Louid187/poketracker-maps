@@ -1,9 +1,9 @@
 {
  "format": 1,
- "revision": 4,
- "date": "2026-12-29",
+ "revision": 5,
+ "date": "2026-12-30",
  "files": {
-  "fire-red-leaf-green.json": "8c5f54bd6ee3b094677188e2ca753713978cea01e8284eafe90caa9ed3ed8e1f",
-  "heart-gold-soul-silver.json": "0f53f7a8d41665095fe655ae01094f4070a62bb198e37cb1091c1d66125a6d7c"
+  "fire-red-leaf-green.json": "76ce459886e13880ecb28668efea83e3392d16ab37492a5b16a366f7bdd7f4df",
+  "heart-gold-soul-silver.json": "ce70cc3264d30829e25bd46cf95c3c979cc0bc22e04080f856dd6a266cf5e3e7"
  }
 }
